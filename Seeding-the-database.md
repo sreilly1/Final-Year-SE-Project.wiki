@@ -1,0 +1,1 @@
+Make sure you have deleted all tables from the "group_se_project" tale in your phpmyadmin then run the command "php artisan migrate --seed", this will migrate the database, i.e. create the necessary web application tables and then fill them some data (only the details of staff/lecturers and modules will be "real" date, the rest will be randomly generated)
